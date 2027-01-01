@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return jsonify({
-        "application": "Banking Devops Lab",
+        "application": "Banking DevOps Lab",
         "message": "Application is running"
     })
 
@@ -15,7 +15,7 @@ def home():
 def health():
     return jsonify({
         "status": "healthy",
-        "service": "Banking-DevOps-Lab"
+        "service": "banking-devops-lab"
     })
 
 
